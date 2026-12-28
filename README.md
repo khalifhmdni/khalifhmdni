@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Halo, aku Kha 👋</h1>
   
-  ```js
+  ```
   const kha = 10000
   console.log(kha)
   ```
