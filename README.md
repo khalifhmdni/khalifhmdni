@@ -1,4 +1,3 @@
-## Hi
 <div align="center">
   <h1>Halo, aku Kha 👋</h1>
   <p>Selamat datang di profilku</p>
@@ -7,5 +6,5 @@
 
 <details>
   <summary>Tentang aku</summary>
-  <p>Isi ceritamu di sini.</p>
+  <p>Saya baru belajar mengenai Teknologi Informasi.</p>
 </details>
